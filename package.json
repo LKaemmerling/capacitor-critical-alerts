@@ -1,6 +1,6 @@
 {
   "name": "capacitor-critical-alerts",
-  "version": "1.0.4",
+  "version": "1.2.0",
   "description": "Capacitor plugin for iOS Critical Alerts permission",
   "main": "dist/plugin.cjs.js",
   "module": "dist/esm/index.js",
